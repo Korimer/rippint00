@@ -2,3 +2,4 @@
 sitemap.xml
 obsidian/*
 !obsidian/placeholder.txt.
+/.direnv/bin
